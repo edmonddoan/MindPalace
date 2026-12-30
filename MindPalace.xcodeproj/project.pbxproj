@@ -1,0 +1,114 @@
+// !$*UTF8*$!
+{
+"archiveVersion" = 1;
+"objectVersion" = 77;
+"objects" = {
+000000000000000000000001 = {
+"isa" = "PBXProject";
+"buildConfigurationList" = 000000000000000000000007;
+"compatibilityVersion" = "Xcode 16.0";
+"mainGroup" = 000000000000000000000002;
+"targets" = (000000000000000000000003);
+"developmentRegion" = "en";
+"knownRegions" = ("en","Base");
+"projectDirPath" = "";
+"preferredProjectObjectVersion" = 77;
+};
+000000000000000000000002 = {
+"isa" = "PBXGroup";
+"children" = (000000000000000000000004,000000000000000000000005);
+"sourceTree" = "<group>";
+};
+000000000000000000000003 = {
+"isa" = "PBXNativeTarget";
+"name" = "MindPalace";
+"buildConfigurationList" = 000000000000000000000008;
+"buildPhases" = (000000000000000000000006);
+"fileSystemSynchronizedGroups" = (000000000000000000000004);
+"productReference" = 000000000000000000000005;
+"productType" = "com.apple.product-type.application";
+"dependencies" = ();
+"buildRules" = ();
+};
+000000000000000000000004 = {
+"isa" = "PBXFileSystemSynchronizedRootGroup";
+"path" = "MindPalace";
+"sourceTree" = "<group>";
+};
+000000000000000000000005 = {
+"isa" = "PBXFileReference";
+"path" = "MindPalace.app";
+"explicitFileType" = "wrapper.application";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+000000000000000000000006 = {
+"isa" = "PBXSourcesBuildPhase";
+"files" = ();
+"buildActionMask" = 2147483647;
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+000000000000000000000007 = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (00000000000000000000000A,00000000000000000000000B);
+"defaultConfigurationName" = "Release";
+};
+00000000000000000000000A = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"ALWAYS_SEARCH_USER_PATHS" = "NO";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+};
+};
+00000000000000000000000B = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"ALWAYS_SEARCH_USER_PATHS" = "NO";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+000000000000000000000008 = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (00000000000000000000000C,00000000000000000000000D);
+"defaultConfigurationName" = "Release";
+};
+00000000000000000000000C = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "app.mindpalace.local";
+"PRODUCT_NAME" = "MindPalace";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_CFBundleDisplayName" = "Mind Palace";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"TARGETED_DEVICE_FAMILY" = 000000000000000000000001;
+"MARKETING_VERSION" = "1.0";
+"CURRENT_PROJECT_VERSION" = 000000000000000000000001;
+};
+};
+00000000000000000000000D = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "app.mindpalace.local";
+"PRODUCT_NAME" = "MindPalace";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_CFBundleDisplayName" = "Mind Palace";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"TARGETED_DEVICE_FAMILY" = 000000000000000000000001;
+"MARKETING_VERSION" = "1.0";
+"CURRENT_PROJECT_VERSION" = 000000000000000000000001;
+};
+};
+};
+"rootObject" = 000000000000000000000001;
+}
